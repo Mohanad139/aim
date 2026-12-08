@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["47A4X9B47G.com.mohanad139.aim"],
+        "components": [
+          { "/": "/profile/*" },
+          { "/": "/navigate/*" },
+          { "/": "/" }
+        ]
+      }
+    ]
+  }
+}

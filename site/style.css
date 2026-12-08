@@ -1,0 +1,6 @@
+:root{color-scheme:light dark;--bg:#FBF6EF;--fg:#14110F;--mut:#14110F99}
+@media(prefers-color-scheme:dark){:root{--bg:#14110F;--fg:#FBF6EF;--mut:#FBF6EF99}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:48px 24px}
+h1{font-size:34px;margin:0 0 8px}h2{font-size:20px;margin-top:32px}
+p,li{color:var(--mut)}a{color:#007AFF}
